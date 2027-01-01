@@ -25,7 +25,9 @@
     "mocha": "mocha --reporter dot",
     "test": "npm run lint && npm run mocha",
     "test:ci": "npm run test:cover",
-    "test:cover": "nyc npm run mocha"
+    "test:cover": "nyc npm run mocha",
+    "ets:lint": "eslint . --config evilution.eslint.config.mjs",
+    "ets:tsc-check": "tsc --noEmit -p evilution.tsconfig.json"
   },
   "devDependencies": {
     "eslint": "^8.57.0",
